@@ -1,3 +1,5 @@
+package Java;
+
 public class Findithbit {
     public static void main(String[] args){
         int num =10;

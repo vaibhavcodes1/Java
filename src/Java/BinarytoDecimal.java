@@ -1,3 +1,5 @@
+package Java;
+
 public class BinarytoDecimal {
     public static void main(String[] args){
         int binary = 1101;
