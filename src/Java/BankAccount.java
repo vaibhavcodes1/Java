@@ -9,6 +9,7 @@ class Accountbank {
     }
 
     void deposite(int amount) {
+        if(amount<0) throw new IllegalArgumentException("Deposite amount cannot be negative");
         balance = balance + amount;
         System.out.println("After deposite amount=" + balance);
 
